@@ -5,21 +5,21 @@
 # Test runner.
 colorama==0.4.6 ; sys_platform == "win32"
 iniconfig==2.3.1
-packaging==26.3
-pluggy==1.6.0
+packaging==26.4
+pluggy==1.7.0
 Pygments==2.21.0
-pytest==9.1.1
+pytest==9.2.0
 
 # Coverage of the test run, with the threshold in pyproject.toml.
-coverage==7.17.3
+coverage==7.17.5
 pytest-cov==7.1.0
 
 # Linter, with its rules in pyproject.toml.
-ruff==0.17.5
+ruff==0.17.6
 
 # FastAPI's TestClient is built on httpx2, which requirements.txt already pins
 # because the API uses it to call Supabase.
 
 # ASGI server for running the API locally (Vercel provides its own in production).
-click==8.5.0
+click==8.5.1
 uvicorn==0.54.0
